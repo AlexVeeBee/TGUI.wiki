@@ -1,10 +1,10 @@
 
 # Setting up a simple ui window
 
-1. Add `#include "TGUI_manager.lua"` and `#include "./TGUI_ui_library.lua"` as the first and second line
+1. Add `#include "../TGUI/TGUI_manager.lua"` and `#include "../TGUI/TGUI_ui_library.lua"` as the first and second line
 ```lua
-#include "TGUI_ui_library.lua"
-#include "TGUI_manager.lua"
+#include "../TGUI/TGUI_ui_library.lua"
+#include "../TGUI/TGUI_manager.lua"
 ```
 2. create two functions called `init` and `draw`
 ```lua
@@ -49,8 +49,8 @@ end
 end result should look like this, if you can under stand my documenting skills
 
 ```lua
-#include "TGUI_ui_library.lua"
-#include "TGUI_manager.lua"
+#include "../TGUI/TGUI_ui_library.lua"
+#include "../TGUI/TGUI_manager.lua"
 
 function init()
   ALL_WINDOWS_OPEN = {}
