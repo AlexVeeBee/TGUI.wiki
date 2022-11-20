@@ -5,6 +5,7 @@
 ```lua
 #include "../TGUI/TGUI_ui_library.lua"
 #include "../TGUI/TGUI_manager.lua"
+-- Workshop ID coming when TGUI is released to the workshop
 ```
 2. create two functions called `init` and `draw`
 ```lua
