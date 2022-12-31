@@ -20,6 +20,7 @@ end
 ```lua
 function init()
   ALL_WINDOWS_OPEN = {}
+  tgui_ui_assets = "PATH/TO/TEXTURES"
   table.insert(ALL_WINDOWS_OPEN, {
     firstFrame = true,
     title = "My Simple Window!",
