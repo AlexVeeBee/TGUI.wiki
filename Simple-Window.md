@@ -56,6 +56,7 @@ end result should look like this, if you can under stand my documenting skills
 
 function init()
   ALL_WINDOWS_OPEN = {}
+  tgui_ui_assets = "PATH/TO/TEXTURES"
   -- Your init code
   table.insert(ALL_WINDOWS_OPEN, {
     firstFrame = true,
